@@ -4,7 +4,7 @@ use std::ffi::c_void;
 use engage::{
     proc::ProcInst,
     script::EventScript,
-    menu::config::ConfigBasicMenuItem,
+    menu::menu_item::config::ConfigBasicMenuItem,
 };
 
 // 0.1.0
